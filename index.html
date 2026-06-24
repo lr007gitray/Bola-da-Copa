@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolão da Pastelaria - Acerte o Placar!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <!-- O banner da pastelaria entra bem aqui no topo -->
+            <img src="pastel.jpg" alt="Banner Bolão da Pastelaria" class="banner-img">
+
+            <h1>ACERTE O PLACAR!</h1>
+            <p class="subtitle">O primeiro que acertar o placar de <strong>Brasil x Escócia</strong> vai ganhar:</p>
+            
+            <div class="premio">
+                <h2>R$ 20,00</h2>
+                <p>DE CRÉDITO NO PRÓXIMO PEDIDO</p>
+            </div>
+            
+            <div class="alerta-tempo">
+                <span class="emoji-relogio">⏰</span> Palpites válidos até às 19h
+            </div>
+        </header>
+
+        <main>
+            <form id="form-palpite">
+                <div class="placar-input">
+                    <div class="time">
+                        <span class="bandeira">🇧🇷</span>
+                        <label for="brasil">Brasil</label>
+                        <input type="number" id="brasil" min="0" required placeholder="0">
+                    </div>
+                    
+                    <span class="vs">X</span>
+                    
+                    <div class="time">
+                        <span class="bandeira">🏴󠁧󠁢󠁳󠁣󠁴󠁿</span>
+                        <label for="escocia">Escócia</label>
+                        <input type="number" id="escocia" min="0" required placeholder="0">
+                    </div>
+                </div>
+
+                <div class="dados-usuario">
+                    <input type="text" id="nome" placeholder="Seu Nome Completo" required>
+                    <input type="tel" id="whatsapp" placeholder="Seu WhatsApp (Ex: 11999998888)" required>
+                </div>
+
+                <button type="submit" id="btn-enviar">Enviar Palpite Oficial 🚀</button>
+            </form>
+        </main>
+
+        <footer>
+            <p>Pastel dos Reis &copy; 2026 - Boa sorte!</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

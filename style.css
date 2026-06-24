@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* Fundo vermelho escuro para dar fome e combinar com o logo */
+    background-color: #8B0000; 
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.4); /* Fundo escurecido para destacar o texto */
+    border: 3px solid #ffdf00; /* Borda amarela combinando com o texto do banner */
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+
+/* Estilo do seu Banner */
+.banner-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #ffdf00;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.premio {
+    background-color: #ffdf00; /* Caixa amarela chamativa */
+    color: #333;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.premio h2 {
+    color: #cc0000; /* Valor em vermelho vibrante */
+    font-size: 2.7rem;
+    font-weight: bold;
+}
+
+.premio p {
+    font-weight: bold;
+    color: #000;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+}
+
+.alerta-tempo {
+    color: #ffdf00;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.placar-input {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+}
+
+.bandeira {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+.time label {
+    font-weight: bold;
+    color: #ffdf00;
+    margin-bottom: 8px;
+}
+
+.time input {
+    width: 70px;
+    height: 50px;
+    font-size: 1.8rem;
+    text-align: center;
+    border-radius: 8px;
+    border: 2px solid #ffdf00;
+    background: #fff;
+    color: #333;
+    font-weight: bold;
+}
+
+.vs {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ffdf00;
+    margin-top: 30px;
+}
+
+.dados-usuario input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ffdf00;
+    font-size: 1rem;
+    background: #fff;
+    color: #333;
+}
+
+#btn-enviar {
+    width: 100%;
+    background-color: #009b3a; /* Mantive o verde aqui porque significa "Enviar/Sucesso" e destaca muito bem no vermelho */
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+    box-shadow: 0 4px 15px rgba(0, 155, 58, 0.4);
+}
+
+#btn-enviar:hover {
+    background-color: #007b2e;
+    transform: scale(1.02);
+}
+
+footer {
+    margin-top: 25px;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
